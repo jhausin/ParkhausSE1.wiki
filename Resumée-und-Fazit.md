@@ -17,3 +17,4 @@ Außerdem mussten wir uns auch über den Vorlesungsinhalt hinaus Wissen aneignen
 Des Weiteren ist uns bewusst geworden, dass wir die Design Pattern noch vertiefen müssen, da diese bei der Umsetzung Schwierigkeiten bereitet haben und somit weniger angewendet worden sind.
 Das Testen der Servlets und das allgemeine Testen muss vertieft werden.
 Der Umgang mit Git muss verbessert und die Zuordnung des Codes zu verschiedenen Autoren sichergestellt werden. 
+Abschließend lässt sich sagen, dass wir kein perfektes Endergebniss erziehlen konnten. Jedoch sind wir uns sicher, dass diese Erfahrung die Qualität kommender Projekte erhöhen wird.
