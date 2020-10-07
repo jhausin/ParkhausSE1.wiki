@@ -1,1 +1,3 @@
-soon..
+Digitalisierung ist unserer Meinung nach ein wichtiges Konzept, um analoge Daten und Vorgänge greifbarer zu machen. Durch visuelle Darstellung lassen sich beispielsweise Datentransfers besser verstehen. Außerdem unterstützt die Digitalisierung die Verfügbarkeit und Speicherung von Wissen.
+Ein sehr gutes aktuelles Beispiel ist die COVID19-Pandemie. In dieser unvorhergesehen schweren Zeit ermöglicht die Digitalisierung den meisten Unternehmen, ihre Arbeit fortzusetzen. Geschäfte, welche normalerweise nur im Laden verkaufen, steigen auf Webshops um. Digitalisierte Daten lassen sich mit geringerem Aufwand verarbeiten (Automatisierung).
+Somit hat die Digitalisierung für jeden einen Mehrwert.
