@@ -1,0 +1,1 @@
+![Kanban-Board](https://raw.githubusercontent.com/jhausin/ParkhausSE1/master/Kanban.png)
