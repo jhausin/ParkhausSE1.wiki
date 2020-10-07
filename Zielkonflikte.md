@@ -1,0 +1,3 @@
+Zu Beginn des Projekts hatte jeder seine eigene Vorstellung von der Umsetzung. Diese wurden ausdiskutiert und durch Kompromisse auf einen Nenner gebracht. Außerdem ließen sich unter Beachtung der begrenzten Zeit nicht alle Ideen realistisch mit einbeziehen. 
+Im weiteren Verlauf gab es einen Konflikt bei der Umsetzung der Simulation. Sollte diese Step-by-Step durchführbar sein oder automatisch ablaufen. Wir haben uns darauf geeinigt, eine automatische Simulation zu implementieren und, sofern es die Zeit zulässt, eine manuelle zu ergänzen.
+Die Nutzung der Parkhaus-Applikation vom Digital Maker Space hat uns Probleme bereitet. Somit haben wir uns dazu entschieden, die Visualisierung selber umzusetzen.
